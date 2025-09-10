@@ -27,7 +27,7 @@ const LoginPage: React.FC = () => {
         <form className="flex max-w-md flex-col gap-4">
           <div>
             <div className="mb-2 block">
-              <Label htmlFor="email1" value="Mail Junia (administrateur)" />
+              <Label htmlFor="email1" value="Mail JUNIA (administrateur)" />
             </div>
             <TextInput id="email1" type="email" placeholder="prenom.nom@...junia.com" required 
               onChange={(e) => setEmail(e.target.value)}
