@@ -19,7 +19,7 @@ export const getUpdate = async () => {
                 version : update.version,
                 date : update.date,
                 titleVisu: "Ajouts",
-                titleContent: update.ajouts,
+                contentVisu: update.ajouts,
                 titleDev: "Changements",
                 contentDev: update.changements,
             };
